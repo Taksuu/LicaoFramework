@@ -1,0 +1,1 @@
+Um framework é tipo uma caixa de ferramentas com um manual de instruções e a planta do projeto já pronta. Ele te dá o essencial para começar a construir sem ter que criar tudo do zero.
